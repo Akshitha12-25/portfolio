@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akshitha Nalla | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f9f7ff;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#6a0dad,#8a2be2);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:white;
+    color:#6a0dad;
+    padding:12px 25px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+h2{
+    color:#4b0082;
+    margin-bottom:20px;
+    border-bottom:2px solid #ddd;
+    padding-bottom:8px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.skill-card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    transition:.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-5px);
+}
+
+.project{
+    border-left:5px solid #6a0dad;
+}
+
+.project:hover{
+    transform:translateY(-5px);
+    transition:.3s;
+}
+
+ul{
+    padding-left:20px;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+.contact a{
+    color:#6a0dad;
+    text-decoration:none;
+}
+
+.contact a:hover{
+    text-decoration:underline;
+}
+
+footer{
+    background:#6a0dad;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#6a0dad;
+    color:white;
+    border:none;
+    border-radius:50%;
+    width:45px;
+    height:45px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2rem;
+}
+
+nav a{
+    display:block;
+    margin:10px 0;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Akshitha Nalla</h1>
+
+<p>
+Information Technology Student |
+Full Stack Developer |
+DSA Enthusiast
+</p>
+
+<a href="#projects" class="btn">View Projects</a>
+
+<nav>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#achievements">Achievements</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="card">
+
+<p>
+Information Technology student with a strong foundation in programming,
+Data Structures & Algorithms, and web development.
+Experienced in building practical projects and continuously improving
+problem-solving skills. Currently exploring machine learning and eager
+to contribute to innovative software solutions.
+</p>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="card">
+
+<h3>Bachelor of Technology in Information Technology</h3>
+
+<p>
+B V Raju Institute of Technology
+</p>
+
+<p>
+2023 - 2027
+</p>
+
+<p>
+CGPA: 9.33 / 10.00
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Intermediate</h3>
+
+<p>
+FIITJEE Junior College
+</p>
+
+<p>
+2021 - 2023
+</p>
+
+<p>
+Percentage: 98%
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Technical Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill-card">
+<h3>Programming Languages</h3>
+<p>C, C++, Python</p>
+</div>
+
+<div class="skill-card">
+<h3>Web Technologies</h3>
+<p>HTML, CSS, JavaScript, React.js, Node.js, REST APIs</p>
+</div>
+
+<div class="skill-card">
+<h3>Databases</h3>
+<p>MongoDB, MySQL</p>
+</div>
+
+<div class="skill-card">
+<h3>Tools</h3>
+<p>Git, GitHub, VS Code</p>
+</div>
+
+</div>
+
+</section>
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="card project">
+
+<h3>EduEssentials</h3>
+
+<p>
+Developed an online platform for buying and selling secondhand books
+and stationery, providing a convenient and user-friendly marketplace
+for students and parents.
+</p>
+
+<p>
+Enabled sellers to upload product images and display contact details,
+allowing buyers to directly connect with sellers for seamless
+transactions.
+</p>
+
+<p>
+<strong>Technologies:</strong>
+React.js, Node.js, MongoDB, HTML, CSS, JavaScript
+</p>
+
+</div>
+
+<div class="card project">
+
+<h3>Real-Time Pothole Detection and Classification Using YOLO</h3>
+
+<p>
+Developed a road damage detection system using YOLO and OpenCV
+to identify potholes in real-time from video streams.
+</p>
+
+<p>
+Implemented ROI filtering and severity classification
+(Low / Medium / High) to improve detection accuracy and
+support smart transportation applications.
+</p>
+
+<p>
+<strong>Technologies:</strong>
+Python, YOLO, OpenCV
+</p>
+
+</div>
+
+<div class="card project">
+
+<h3>Weather Application</h3>
+
+<p>
+Developed a real-time weather application that fetches
+live weather data based on user input.
+</p>
+
+<p>
+Integrated a weather API to display temperature,
+humidity, wind speed, and current weather conditions
+through a clean and responsive user interface.
+</p>
+
+<p>
+<strong>Technologies:</strong>
+HTML, CSS, JavaScript
+</p>
+
+</div>
+
+</section>
+
+<section id="achievements">
+
+<h2>Achievements & Certifications</h2>
+
+<div class="card">
+
+<ul>
+
+<li>
+Smart Interviews Smart Coder DSA Certification
+</li>
+
+<li>
+Secured 2nd Runner-up position in aBAJA 2025
+</li>
+
+<li>
+Achieved 80% (Elite + Silver) in The Joy of Computing Using Python - NPTEL
+</li>
+
+<li>
+Achieved 76% (Elite + Silver) in Programming in Modern C++ - NPTEL
+</li>
+
+<li>
+Achieved 81% (Elite + Silver) in Soft Skills - NPTEL
+</li>
+
+<li>
+Successfully completed Frontend with JavaScript Certification by TASK
+</li>
+
+<li>
+Salesforce Certified Agentforce Specialist Certification
+</li>
+
+<li>
+Participated in Failathon - a 24-hour event conducted by E-Cell BVRIT
+</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<div class="card contact">
+
+<p>
+📧 Email:
+<a href="mailto:23211a1202@bvrit.ac.in">
+23211a1202@bvrit.ac.in
+</a>
+</p>
+
+<p>
+📱 Phone:
+9392682009
+</p>
+
+<p>
+💼 LinkedIn:
+<a href="https://www.linkedin.com/in/akshitha-nalla-197259293" target="_blank">
+akshitha-nalla
+</a>
+</p>
+
+<p>
+💻 GitHub:
+<a href="https://github.com/Akshitha12-25" target="_blank">
+Akshitha12-25
+</a>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+<p>
+© 2026 Akshitha Nalla. All rights reserved.
+</p>
+</footer>
+
+<button
+id="topBtn"
+onclick="window.scrollTo({top:0,behavior:'smooth'})">
+↑
+</button>
+
+</body>
+</html>
